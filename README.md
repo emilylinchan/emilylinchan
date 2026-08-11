@@ -10,15 +10,93 @@
 
 ## About Me
 
-I'm a Computer Engineering student at McMaster University passionate about embedded systems, digital logic design, and hardware-software integration. I enjoy building projects that bridge hardware and software—from embedded firmware and robotics to RTL design and PCBs. I'm always eager to learn, tackle new challenges, and apply my skills to make a meaningful impact!
+Computer Engineering student at McMaster University working across embedded firmware, RTL design, and PCB development. I enjoy building at the hardware/software boundary, from quadruped robots and FPGA systems to the tools that make them easier to debug and understand.
 
 ---
 
-## Currently Building
+## Projects
 
-- 🦀 **Hermit Crab** — A quadruped robot built from the ground up with a custom chassis, PCB, ESP32 firmware, and a multitasking FreeRTOS control system.
-- 📡 **Logic Analyzer** — A Verilog-based digital logic analyzer for the DE10-Lite FPGA featuring signal sampling, trigger detection, on-chip memory buffering, UART communication, and a Python waveform viewer.
-  
+<table>
+<tr>
+<td width="42%">
+<img src="https://github.com/emilylinchan/hermit-crab/blob/main/hardware/cad/Hermit_Prototype.png" alt="Hermit Crab quadruped robot" width="100%">
+</td>
+<td width="58%">
+<h3>🦀 Hermit Crab — Quadruped Robot <sub><em>(in progress)</em></sub></h3>
+<p>Custom 4-layer PCB integrating an ESP32-S3, IMU, OLED, and buck/LDO power architecture, with dual-core FreeRTOS firmware for real-time motion control, servo interpolation, and Wi-Fi/CLI interfaces.</p>
+<p><em>Altium · C++ · ESP32 · FreeRTOS</em></p>
+<p><a href="https://github.com/emilylinchan/hermit-crab">Repo →</a> · <a href="https://youtu.be/UnXPqfklwHU">Demo →</a></p>
+</td>
+</tr>
+
+<tr>
+<td width="42%">
+<img src="https://github.com/emilylinchan/logic-analyzer/blob/main/docs/i2c_annotated_thumbnail.png" alt="Python waveform viewer showing captured signals" width="100%">
+</td>
+<td width="58%">
+<h3>📡 FPGA Logic Analyzer</h3>
+<p>8-channel Verilog logic analyzer on the Intel MAX 10 with configurable sampling, trigger logic, and on-chip memory buffering. Captures stream to a host over my own reusable <a href="https://github.com/emilylinchan/REPO-NAME">UART IP core</a>, where a Python tool renders the waveforms.</p>
+<p><em>Verilog · Quartus Prime · QuestaSim · Python</em></p>
+<p><a href="https://github.com/emilylinchan/logic-analyzer">Repo →</a> · <a href="https://youtu.be/mqicU0098UM">Demo →</a></p>
+</td>
+</tr>
+
+<tr>
+<td width="42%">
+<img src="https://github.com/emilylinchan/led-spectrum/blob/main/assets/led_spectrum.png" alt="512-LED panel displaying a live audio spectrum" width="100%">
+</td>
+<td width="58%">
+<h3>🎵 LED Audio Spectrum Visualizer</h3>
+<p>A terminal-based C++ spectrum visualizer extended into a physical 512-LED display — custom hardware plus an ESP32 handling UDP communication and WS2812B control, driving real-time FFT visualization across two chained panels.</p>
+<p><em>C++ · ESP32 · WS2812B · UDP</em></p>
+<p><a href="https://github.com/emilylinchan/led-spectrum">Repo →</a> · <a href="https://youtu.be/wcKMABsJvr0">Demo →</a></p>
+</td>
+</tr>
+
+<tr>
+<td width="42%">
+<img src="https://github.com/emilylinchan/tof-spatial-mapping/blob/main/docs/images/results.png" alt="3D point cloud generated from ToF scan data" width="100%">
+</td>
+<td width="58%">
+<h3>🗺️ Spatial Mapping System</h3>
+<p>Embedded 360° time-of-flight mapping system on an MSP432, written in C and ARM Assembly for sensor acquisition, motor control, and autonomous navigation. A Python pipeline turns UART telemetry into 3D point-cloud visualizations.</p>
+<p><em>C · MSP432 · ARM Assembly · Python</em></p>
+<p><a href="https://github.com/emilylinchan/tof-spatial-mapping">Repo →</a></p>
+</td>
+</tr>
+</table>
+
+**Other Projects**
+
+- [UART IP Core](https://github.com/emilylinchan/uart-verilog) ([demo](https://youtu.be/gm2INJvLMKM)) — parameterized Verilog UART with TX/RX modules, baud generator, and self-checking testbench
+- [INA228 Driver](https://github.com/emilylinchan/ina228-driver) ([demo](https://youtu.be/eXcZ65j4AdI)) — platform-independent I²C power-monitor driver and a Python-based real-time telemetry visualization tool
+
+---
+
+## Experience
+
+### 🛠️ Automation Intern — **Indusflow Systems** <sub>(May 2026 – Present)</sub>
+- Engineering automation solutions by developing scripts and integrating APIs to streamline cross-platform workflows
+- Building RPA workflows to improve operational efficiency and reduce manual effort
+
+### 🤖 McMaster Exoskeleton <sub>(Sept 2025 – Present)</sub>
+**Sensing & Actuation Co-Lead** <sub>(June 2026 – Present)</sub>
+- Co-leading a team of ~10 students designing STM32-based joint control PCBs for a lower-limb exoskeleton, and developing embedded firmware for sensor integration and actuator control
+
+**Power Architecture Member** <sub>(Sept 2025 – May 2026)</sub>
+- Designed a low-voltage power distribution PCB in Altium and wrote STM32 firmware in C for power monitoring, precharge control, fault detection, and CAN/I2C/UART communication
+- Built Python tools for real-time power and CAN telemetry logging and visualization
+
+---
+
+## Beyond Engineering
+
+Competitive boxer and kickboxer representing Canada internationally in Italy, Hungary, South Africa, and Turkey.
+
+- 🏆 **4× Canadian National Kickboxing Champion**
+- 🥇 **WAKO North American Open Champion** <sub>(Sept 2025)</sub> · **WMO Canadian Pro/Am Featherweight Champion** <sub>(Jul 2025)</sub>
+- 🥉 **WAKO Junior World Championships Bronze Medalist** <sub>(Aug 2024)</sub>
+
 ---
 
 ## Tech Stack
@@ -30,14 +108,12 @@ I'm a Computer Engineering student at McMaster University passionate about embed
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Verilog](https://img.shields.io/badge/Verilog-006600?style=for-the-badge&logoColor=white)
 ![ARM Assembly](https://img.shields.io/badge/ARM%20Assembly-C1272D?style=for-the-badge&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-000000?style=for-the-badge&logo=gnubash&logoColor=white)
 
 **Embedded & Hardware**
 
 ![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![MSP432](https://img.shields.io/badge/MSP432-CC0000?style=for-the-badge&logo=texasinstruments&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-6DB33F?style=for-the-badge&logoColor=white)
 ![Intel FPGA](https://img.shields.io/badge/Intel%20FPGA-0071C5?style=for-the-badge&logo=intel&logoColor=white)
@@ -48,49 +124,9 @@ I'm a Computer Engineering student at McMaster University passionate about embed
 ![Quartus Prime](https://img.shields.io/badge/Quartus%20Prime-0071C5?style=for-the-badge&logoColor=white)
 ![QuestaSim](https://img.shields.io/badge/QuestaSim-00A9CE?style=for-the-badge&logoColor=white)
 ![LTspice](https://img.shields.io/badge/LTspice-A2AD00?style=for-the-badge&logo=ltspice&logoColor=white)
-![PSpice](https://img.shields.io/badge/PSpice-EE3124?style=for-the-badge&logoColor=white)
-![Autodesk Inventor](https://img.shields.io/badge/Autodesk%20Inventor-F5A623?style=for-the-badge&logo=autodesk&logoColor=white)
 
-**Software & Tools**
+**Also work with** — Git · Linux · CMake · SQL · pandas · MATLAB · PowerShell · Bash · Azure · Power BI · Power Automate · n8n · AutoDesk Inventor
 
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
----
-
-## Experience
-
-### 🛠️ Automation Intern — **Indusflow Systems** <sub>(May 2026 – Present)</sub>
-- Engineering automation solutions by developing scripts and integrating APIs to streamline cross-platform workflows
-- Building RPA workflows to improve operational efficiency and reduce manual effort
-
-### 🤖 Sensing & Actuation Co-Lead — **McMaster Exoskeleton** <sub>(June 2026 – Present)</sub>
-- Co-leading a team of ~10 students to design STM32-based joint control PCBs for a lower-limb exoskeleton
-- Developing embedded firmware for sensor integration and actuator control
-
-### ⚡ Power Architecture Member — **McMaster Exoskeleton** <sub>(September 2025 – May 2026)</sub>
-- Designed a low-voltage power distribution PCB in Altium Designer
-- Developed STM32 firmware in C for power monitoring, precharge control, fault detection, and CAN/I2C/UART communication
-- Built Python tools for real-time power and CAN telemetry logging and visualization
-
----
-
-## Beyond Engineering
- 
-Outside the lab, I'm a competitive boxer and kickboxer who has represented Canada internationally in Italy, Hungary, South Africa, and Turkey.
- 
-- 🥇 **WAKO North American Open Champion** <sub>(Sept 2025)</sub>
-- 🥇 **WMO Canadian Pro/Am Featherweight Champion** <sub>(Jul 2025)</sub>
-- 🥉 **WAKO Junior World Championships Bronze Medalist** <sub>(Aug 2024)</sub>
-- 🥇 **WAKO Turkish World Cup Gold Medalist** <sub>(May 2024)</sub>
-- 🏆 **4× Canadian National Kickboxing Champion**
 ---
 
 <div align="center">
@@ -98,5 +134,5 @@ Outside the lab, I'm a competitive boxer and kickboxer who has represented Canad
 *Let's connect!* &nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/emilylinchan)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=emilylinchan@gmail.com)
- 
+
 </div>
