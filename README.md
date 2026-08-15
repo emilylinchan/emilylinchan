@@ -2,7 +2,7 @@
 
 # Hi, I'm Emily Chan 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=EC4899&center=true&vCenter=true&random=false&width=600&lines=Computer+Engineering+%40+McMaster;Embedded+Systems+%26+Digital+Logic+Design)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=EC4899&center=true&vCenter=true&random=false&width=600&lines=Computer+Engineering+%40+McMaster;Embedded+Systems+%26+Hardware+Design)](https://git.io/typing-svg)
 
 </div>
 
@@ -94,8 +94,10 @@ Computer Engineering student at McMaster University working across embedded firm
 Competitive boxer and kickboxer representing Canada internationally in Italy, Hungary, South Africa, and Turkey.
 
 - 🏆 **4× Canadian National Kickboxing Champion**
-- 🥇 **WAKO North American Open Champion** <sub>(Sept 2025)</sub> · **WMO Canadian Pro/Am Featherweight Champion** <sub>(Jul 2025)</sub>
+- 🥇 **WAKO North American Open Champion** <sub>(Sept 2025)</sub>
+- 🥇 **WMO Canadian Pro/Am Featherweight Champion** <sub>(Jul 2025)</sub>
 - 🥉 **WAKO Junior World Championships Bronze Medalist** <sub>(Aug 2024)</sub>
+- 🥇 **WAKO Turkish World Cup Gold Medalist** <sub>(May 2024)</sub>
 
 ---
 
