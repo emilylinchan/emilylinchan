@@ -75,18 +75,17 @@ Computer Engineering student at McMaster University working across embedded firm
 
 ## Experience
 
-### 🛠️ Automation Intern — **Indusflow Systems** <sub>(May 2026 – Present)</sub>
-- Engineering automation solutions by developing scripts and integrating APIs to streamline cross-platform workflows
-- Building RPA workflows to improve operational efficiency and reduce manual effort
-
 ### 🤖 McMaster Exoskeleton <sub>(Sept 2025 – Present)</sub>
-**Sensing & Actuation Co-Lead** <sub>(June 2026 – Present)</sub>
-- Co-leading a team of ~10 students designing STM32-based joint control PCBs for a lower-limb exoskeleton, and developing embedded firmware for sensor integration and actuator control
+**Sensing & Actuation Lead** <sub>(June 2026 – Present)</sub>
+- Leading a 10-student technical team in the electrical development of joint control PCBs for a lower-limb exoskeleton and developing embedded firmware for sensor integration and actuator control
 
 **Power Architecture Member** <sub>(Sept 2025 – May 2026)</sub>
 - Designed a low-voltage power distribution PCB in Altium and wrote STM32 firmware in C for power monitoring, precharge control, fault detection, and CAN/I2C/UART communication
 - Built Python tools for real-time power and CAN telemetry logging and visualization
 
+### 🛠️ Automation Intern — **Indusflow Systems** <sub>(May 2026 – Aug 2026)</sub>
+- Engineered automation solutions by developing scripts and integrating APIs to streamline cross-platform workflows
+- Built RPA workflows to improve operational efficiency and reduce manual effort
 ---
 
 ## Beyond Engineering
