@@ -35,7 +35,7 @@ Computer Engineering student at McMaster University working across embedded firm
 </td>
 <td width="58%">
 <h3>📡 FPGA Logic Analyzer</h3>
-<p>8-channel Verilog logic analyzer on the Intel MAX 10 with configurable sampling, trigger logic, and on-chip memory buffering. Captures stream to a host over my own reusable <a href="https://github.com/emilylinchan/REPO-NAME">UART IP core</a>, where a Python tool renders the waveforms.</p>
+<p>8-channel Verilog logic analyzer on the Intel MAX 10 with configurable sampling, trigger logic, and on-chip memory buffering. Captures stream to a host over my own reusable <a href="https://github.com/emilylinchan/uart-verilog">UART IP core</a>, where a Python tool renders the waveforms.</p>
 <p><em>Verilog · Quartus Prime · QuestaSim · Python</em></p>
 <p><a href="https://github.com/emilylinchan/logic-analyzer">Repo →</a> · <a href="https://youtu.be/mqicU0098UM">Demo →</a></p>
 </td>
