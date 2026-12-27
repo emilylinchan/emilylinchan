@@ -107,7 +107,8 @@ Competitive boxer and kickboxer representing Canada internationally in Italy, Hu
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Verilog](https://img.shields.io/badge/Verilog-006600?style=for-the-badge&logoColor=white)
+![Verilog](https://img.shields.io/badge/Verilog-2E86C1?style=for-the-badge&logoColor=white)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-1A5276?style=for-the-badge&logoColor=white)
 ![ARM Assembly](https://img.shields.io/badge/ARM%20Assembly-C1272D?style=for-the-badge&logoColor=white)
 
 **Embedded & Hardware**
