@@ -75,6 +75,8 @@ I'm a Computer Engineering student at McMaster University who enjoys building at
 
 ## Experience
 
+### 🖥️ Graphics Hardware Validation Intern — **Intel** <sub>(Incoming, May 2027)</sub>
+
 ### 🤖 McMaster Exoskeleton <sub>(Sept 2025 – Present)</sub>
 **Sensing & Actuation Lead** <sub>(June 2026 – Present)</sub>
 - Leading a 10-student technical team in the electrical development of joint control PCBs for a lower-limb exoskeleton and developing embedded firmware for sensor integration and actuator control
