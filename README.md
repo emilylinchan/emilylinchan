@@ -10,7 +10,7 @@
 
 ## About Me
 
-Computer Engineering student at McMaster University working across embedded firmware, RTL design, and PCB development. I enjoy building at the hardware/software boundary, from quadruped robots and FPGA systems to the tools that make them easier to debug and understand.
+I'm a Computer Engineering student at McMaster University who enjoys building at the intersection of hardware and software. I'm particularly interested in embedded systems, robotics, and hardware design, and love taking projects through the entire stack, from schematics and PCB design to embedded firmware and software.
 
 ---
 
